@@ -6,6 +6,6 @@ O PDF contém abertura, resumo personalizado, pontuação, três materiais da ve
 
 Dados salvos apenas no navegador, separando as respostas dos dois percursos. Não há envio de e-mail nem coleta em servidor. O site baixa apenas os cinco PDFs necessários quando o participante pede o resultado.
 
-Nota editorial: o arquivo fornecido Moderna F.pdf contém referências masculinas; mantido conforme recebido e sinalizado no resultado quando selecionado.
+Material Moderna / Dramática feminino atualizado com o PDF corrigido enviado em 10/12/2026.
 
 Publique index.html junto às pastas assets/ e materials/. O HTML independente entregue contém todos os arquivos incorporados e funciona também sem internet.
