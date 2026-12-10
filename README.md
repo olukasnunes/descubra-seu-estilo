@@ -1,36 +1,11 @@
 # Descubra seu Estilo
 
-Formulário de estilos pessoais com nove perguntas, seleção de uma a três alternativas e resultado personalizado em PDF. Versão masculina com conteúdo provisório.
+Formulário masculino (9 perguntas) e feminino (10 perguntas), com 1 a 3 respostas por pergunta. Cada resposta pontua a letra indicada no texto da opção. Os três estilos mais pontuados definem o predominante e dois secundários. Empates relevantes exigem preferência do participante.
 
-## Recursos
+O PDF contém abertura, resumo personalizado, pontuação, três materiais da versão escolhida e encerramento, totalizando 17 páginas. Os materiais originais e seus créditos são preservados. A composição 70/20/10 do encerramento é uma sugestão de uso no look, independente dos percentuais da contagem.
 
-- Contagem de pontos por letra, de A a G.
-- Estilo predominante e dois estilos secundários.
-- Desempate explícito sem alterar a pontuação.
-- Revisão e progresso salvo no navegador.
-- PDF com pontuação e páginas dos estilos selecionados.
-- Logo original, Montserrat, Open Sans, azul elétrico e fundo creme da identidade visual.
-- Fotos com transparência preservada.
-- Biblioteca de PDF e fontes incorporadas; imagens hospedadas na pasta `assets/`.
+Dados salvos apenas no navegador, separando as respostas dos dois percursos. Não há envio de e-mail nem coleta em servidor. O site baixa apenas os cinco PDFs necessários quando o participante pede o resultado.
 
-## Executar
+Nota editorial: o arquivo fornecido Moderna F.pdf contém referências masculinas; mantido conforme recebido e sinalizado no resultado quando selecionado.
 
-Acesse https://olukasnunes.github.io/descubra-seu-estilo/ ou abra `index.html` mantendo a pasta `assets/` ao lado.
-
-A versão independente para download incorpora todos os recursos em um único HTML.
-
-## Dados
-
-As respostas e os contatos ficam no armazenamento local do navegador. Não há backend, envio de e-mail, CRM ou sincronização entre aparelhos. Nome e sobrenome aparecem no PDF; telefone e e-mail não são impressos.
-
-## Conteúdo provisório
-
-O material de estilos será atualizado. A seção Clássico / Tradicional está identificada como provisória porque o PDF de referência recebido não contém uma seção própria desse estilo.
-
-## Publicar com GitHub Pages
-
-Em Settings > Pages, selecione Deploy from a branch, branch `main` e pasta `/ (root)`.
-
-## Direitos
-
-O material editorial e as imagens incorporados mantêm os direitos dos respectivos titulares. Este repositório não concede uma licença aberta de redistribuição desses conteúdos.
+Publique index.html junto às pastas assets/ e materials/. O HTML independente entregue contém todos os arquivos incorporados e funciona também sem internet.
